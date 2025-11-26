@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clove Dental - Expert Dental Care in Delhi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header" role="banner">
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="logo">
+          <img src="img/clovelogo.png" alt="Clove Dental Logo" class="site-logo" />
+        </div>
+        <!-- Mobile Menu Toggle -->
+        <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+        </button>
+        <div class="header-buttons" id="navMenu">
+            <button class="btn btn-primary" aria-label="Book an appointment with our dentist"><i class="ri-calendar-2-line"></i> Book Appointment</button>
+            <button class="btn btn-outline" aria-label="Call Clove Dental at 985-6589-510"><i class="ri-phone-line"></i> 985-6589-510</button>
+        </div>
+      </nav>
+    </header>
+
+    <main role="main">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Hero section with consultation form">
+        <div class="hero-image">
+            <img src="img/intro.png" alt="Professional dentist consulting with patient in modern clinic">
+        </div>
+
+        <div class="hero-content">
+            <div class="form-container">
+                <h1>Get Expert Dental Guidance in Delhi</h1>
+                <p>Book your free consultation today and take the first step towards healthy, beautiful teeth.</p>
+                
+                <form id="consultationForm" aria-label="Free dental consultation booking form">
+                    <div class="form-group">
+                        <label for="name" class="sr-only">Full Name</label>
+                        <input type="text" id="name" class="form-input radius" placeholder="Name" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="sr-only">Mobile Number</label>
+                        <input type="tel" id="phone" class="form-input radius" placeholder="Mobile Number" required aria-required="true">
+                    </div>
+                    <div class="form-group captcha-group">
+                        <label for="captcha" class="sr-only">Security Captcha</label>
+                        <input type="text" id="captcha" class="form-input captcha-input" placeholder="Captcha" required aria-required="true">
+                        <div class="captcha-display" id="captchaDisplay" role="img" aria-label="Captcha code">1514</div>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms" required aria-required="true">
+                        <label for="terms">
+                            I agree to CLOVE Dental's <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a> and consent to contact via phone, email, or SMS.
+                        </label>
+                    </div>
+                    <button type="submit" class="btn-submit" aria-label="Submit consultation form">Book a Free Consultation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logo Stats Section -->
+     <section class="logos" aria-label="Clove Dental statistics and achievements">
+      <div class="logo-track">
+        <div class="logo-track-inner">
+          <!-- first set -->
+          <article class="logo-item">
+            <div class="logo-container">
+              <img src="logo/Frame260934760.png" alt="600+ Clinics across India" loading="lazy" />
+              <div class="logo-caption"><strong>600+</strong><span>Clinics</span></div>
+            </div>
+          </article>
+
+          <article class="logo-item">
+            <div class="logo-container">
+              <img src="logo/Frame610.png" alt="1300+ Dentists on staff" loading="lazy" />
+              <div class="logo-caption"><strong>1300+</strong><span>Dentists</span></div>
+            </div>
+          </article>
+
+          <article class="logo-item">
+            <div class="logo-container">
+              <img src="logo/HappyPatients.png" alt="30 Lakh+ Happy Patients" loading="lazy" />
+              <div class="logo-caption"><strong>30 L+</strong><span>Happy Patients</span></div>
+            </div>
+          </article>
+
+          <article class="logo-item">
+            <div class="logo-container">
+              <img src="logo/Implant.png" alt="35000+ Ortho Cases treated" loading="lazy" />
+              <div class="logo-caption"><strong>35K+</strong><span>Ortho Cases</span></div>
+            </div>
+          </article>
+
+          <article class="logo-item">
+            <div class="logo-container">
+              <img src="logo/Vector.png" alt="55000+ Implants successfully placed" loading="lazy" />
+              <div class="logo-caption"><strong>55K+</strong><span>Implants Placed</span></div>
+            </div>
+          </article>
+
+          <!-- duplicate set for seamless loop (keeps visuals identical) -->
+          <article class="logo-item">
+            <div class="logo-container">
+              <img src="logo/Frame260934760.png" alt="600+ Clinics" loading="lazy" />
+              <div class="logo-caption"><strong>600+</strong><span>Clinics</span></div>
+            </div>
+          </article>
+
+          <article class="logo-item">
+            <div class="logo-container">
+              <img src="logo/Frame610.png" alt="1300+ Dentists" loading="lazy" />
+              <div class="logo-caption"><strong>1300+</strong><span>Dentists</span></div>
+            </div>
+          </article>
+
+          <article class="logo-item">
+            <div class="logo-container">
+              <img src="logo/HappyPatients.png" alt="30 Lakh+ Happy Patients" loading="lazy" />
+              <div class="logo-caption"><strong>30 L+</strong><span>Happy Patients</span></div>
+            </div>
+          </article>
+
+          <article class="logo-item">
+            <div class="logo-container">
+              <img src="logo/Implant.png" alt="35000+ Ortho Cases" loading="lazy" />
+              <div class="logo-caption"><strong>35K+</strong><span>Ortho Cases</span></div>
+            </div>
+          </article>
+
+          <article class="logo-item">
+            <div class="logo-container">
+              <img src="logo/Vector.png" alt="55000+ Implants" loading="lazy" />
+              <div class="logo-caption"><strong>55K+</strong><span>Implants Placed</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- type of roots sections  -->
+    
+    <section class="treatments-section">
+      <div class="treatments-container">
+        <h2>Types of Root Canal Treatments</h2>
+        <p>In a root canal, the dentist removes infected pulp, cleans the tooth, and fills it with special material.</p>
+        
+        <div class="treatments-grid">
+          <!-- Root Canal Treatment Card -->
+          <div class="treatment-card">
+            <div class="treatment-image">
+              <img src="img/image453.png" alt="Root Canal Treatment" />
+            </div>
+            <div class="treatment-content">
+              <h3>Root Canal Treatment</h3>
+              <p>Ideal for infected or damaged tooth</p>
+              
+              <div class="treatment-types">
+                <h4>Types of RCT</h4>
+                <ul>
+                  <li>Root Canal Treatment</li>
+                  <li>Spill RCT</li>
+                  <li>Split RCT with rubber dam</li>
+                  <li>Split RCT with laser</li>
+                </ul>
+              </div>
+              
+              <div class="treatment-footer">
+                <div class="price">
+                  <span class="label">Starting Price</span>
+                  <span class="amount">₹ 19,999</span>
+                </div>
+                <button class="btn-treatment">Get Free Consultation</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Re-Root Canal Treatment Card -->
+          <div class="treatment-card">
+            <div class="treatment-image">
+              <img src="img/image4531.png" alt="Re-Root Canal Treatment" />
+            </div>
+            <div class="treatment-content">
+              <h3>Re-Root Canal Treatment</h3>
+              <p>Ideal issues that persist or recur after an initial root canal treatment</p>
+              
+              <div class="treatment-types">
+                <h4>Types of RCT</h4>
+                <ul>
+                  <li>Re-RCT with rubber dam</li>
+                  <li>Re-RCT laser specialist</li>
+                  <li>e-RCT with retrieval of old RCT filling</li>
+                </ul>
+              </div>
+              
+              <div class="treatment-footer">
+                <div class="price">
+                  <span class="label">Starting Price</span>
+                  <span class="amount">₹ 19,999</span>
+                </div>
+                <button class="btn-treatment">Get Free Consultation</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- real smile real transformation  -->
+    <section class="smiles-section">
+      <div class="smiles-container">
+        <h2 class="smiles-title">Real Smiles, Real Transformations</h2>
+        <p class="smiles-subtitle">See the life-changing results our dental implant patients enjoy</p>
+        <div class="smiles-grid">
+            
+            <div class="smile-card">
+              <img src="img/patients/Rectangle8.png" alt="Viram Desai" class="smile-img">
+              <div class="smile-info"><span class="smile-name">Arjun Mehta</span><span class="smile-city">Mumbai</span></div>
+            </div>
+            
+            <div class="smile-card">
+                <img src="img/patients/Rectangle6.png" alt="Kavita Sharma" class="smile-img">
+                <div class="smile-info"><span class="smile-name">Kavita Sharma</span><span class="smile-city">Bangalore</span></div>
+            </div>
+            
+            <div class="smile-card">
+                <img src="img/patients/Rectangle68.png" alt="Neha Joshi" class="smile-img">
+                <div class="smile-info"><span class="smile-name">Neha Joshi</span><span class="smile-city">Delhi</span></div>
+            </div>
+            
+            <div class="smile-card">
+                <img src="img/patients/dentalsetup.png" alt="Arjun Mehta" class="smile-img">
+                <div class="smile-info"><span class="smile-name">Viram Desai</span><span class="smile-city">Chennai</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- why choose clove dental  -->
+
+    <section class="choose-section">
+      <div class="choose-container">
+        <h2 class="choose-title">Why Choose Clove Dental</h2>
+        <p class="choose-sub">Clove Dental is India's leading dental care brand with 600+ clinics nationwide</p>
+
+        <div class="choose-grid">
+          <div class="choose-list">
+            <ul>
+              <li class="choose-item">
+                <span class="choose-title-text">DORI - A.I. enabled Dental chair</span>
+                <span class="plus">+</span>
+                <div class="choose-content">Artificial Intelligence powered dental chair for precise treatment and enhanced patient comfort.</div>
+              </li>
+              <li class="choose-item">
+                <span class="choose-title-text">10x Safety and 4 steps sterilization process</span>
+                <span class="plus">+</span>
+                <div class="choose-content">Advanced sterilization protocols ensuring the highest standards of infection control and safety.</div>
+              </li>
+              <li class="choose-item">
+                <span class="choose-title-text">Experienced and Certified implantologist</span>
+                <span class="plus">+</span>
+                <div class="choose-content">Our team consists of highly trained and certified implantologists with years of clinical expertise.</div>
+              </li>
+              <li class="choose-item">
+                <span class="choose-title-text">Updated with world class equipments</span>
+                <span class="plus">+</span>
+                <div class="choose-content">Latest dental technology and equipment imported from leading manufacturers worldwide.</div>
+              </li>
+              <li class="choose-item">
+                <span class="choose-title-text">Regular audits for safety protocols</span>
+                <span class="plus">+</span>
+                <div class="choose-content">Continuous quality assurance with regular audits to maintain the highest safety and hygiene standards.</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="choose-image">
+            <img src="img/dental.png" alt="Clove Dental clinic" />
+          </div>
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- client section  -->
+
+    <section class="testimonials-section">
+      <div class="testimonials-container">
+        <h2 class="testimonials-title">What Our Patients Say</h2>
+        <p class="testimonials-subtitle">Real smiles, real stories. Here's what our patients love about their CLOVE Dental experience!</p>
+        
+        <div class="testimonials-slider">
+          <div class="testimonials-track">
+            <!-- first set -->
+            <div class="patient-card">
+              <img src="img/clients/1.png" alt="Shubham" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Nikita</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">Aligners</span>
+              </div>
+            </div>
+
+            <div class="patient-card">
+              <img src="img/clients/2.png" alt="Shubpreet" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Aditya</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">Implant</span>
+              </div>
+            </div>
+
+            <div class="patient-card">
+              <img src="img/clients/3.png" alt="Anita" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Shubham</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">Aligners</span>
+              </div>
+            </div>
+
+            <div class="patient-card">
+              <img src="img/clients/4.png" alt="Aarti" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Aarti</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">Dentures</span>
+              </div>
+            </div>
+
+            <div class="patient-card">
+              <img src="img/clients/5.png" alt="Aditya" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Aarti</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">Dentures</span>
+              </div>
+            </div>
+
+            <div class="patient-card">
+              <img src="img/clients/6.png" alt="Nikita" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Shubpreet</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">RCT</span>
+              </div>
+            </div>
+
+            <!-- duplicate set for seamless loop -->
+                     <div class="patient-card">
+              <img src="img/clients/1.png" alt="Shubham" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Nikita</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">Aligners</span>
+              </div>
+            </div>
+
+            <div class="patient-card">
+              <img src="img/clients/2.png" alt="Shubpreet" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Aditya</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">Implant</span>
+              </div>
+            </div>
+
+            <div class="patient-card">
+              <img src="img/clients/3.png" alt="Anita" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Shubham</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">Aligners</span>
+              </div>
+            </div>
+
+            <div class="patient-card">
+              <img src="img/clients/4.png" alt="Aarti" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Aarti</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">Dentures</span>
+              </div>
+            </div>
+
+            <div class="patient-card">
+              <img src="img/clients/5.png" alt="Aditya" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Aarti</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">Dentures</span>
+              </div>
+            </div>
+
+            <div class="patient-card">
+              <img src="img/clients/6.png" alt="Nikita" class="patient-img">
+              <div class="patient-info">
+                <div class="patient-left">
+                  <span class="patient-name">Shubpreet</span>
+                  <span class="patient-location">Indore</span>
+                </div>
+                <span class="patient-service">RCT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- appointment sections  -->
+    <section class="appointment-bar">
+      <div class="appointment-container">
+        <h3 class="appointment-title">Book an Appointment With Clove Dentist in Delhi</h3>
+        <form id="appointmentForm" class="appointment-form">
+          <div class="appointment-row">
+            <input type="text" name="name" class="appointment-input" placeholder="Name" required>
+            <input type="tel" name="phone" class="appointment-input" placeholder="Phone" required>
+            <div class="appointment-captcha">
+              <input type="text" name="captcha" class="appointment-input-catch appt-captcha-input" placeholder="Captcha" required>
+              <div class="appt-captcha-display" id="apptCaptchaDisplay">1514</div>
+            </div>
+        </div>
+        
+        <div class="appointment-row appointment-row-bottom">
+            <label class="appt-checkbox">
+                <input type="checkbox" name="agree" required>
+              <span>I agree to CLOVE Dental's <a href="#">Terms</a> and <a href="#">Privacy Policy</a> and consent to contact via phone, email, or SMS.</span>
+            </label>
+            <button type="submit" class="btn btn-primary appt-submit">Book Free Consultation</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+
+    <!-- safety precision invation section -->
+    <section class="safety-section">
+      <div class="safety-container">
+        <h2 class="safety-title">Safety, Precision, and Innovation</h2>
+        <p class="safety-sub">Advanced care with top safety, sterilization, and technology</p>
+
+        <div class="safety-grid">
+          <div class="safety-card">
+            <img src="img/safety/3.png" alt="Uncompromised Safety" class="safety-img">
+            <div class="safety-overlay">
+              <h3>Uncompromised Safety</h3>
+              <p>10X Safety Protocols for a secure and worry-free dental experience</p>
+              <a href="#" class="safety-link">
+                <img src="img/safety/Search.png" alt="search" class="safety-icon"> 
+                <span>Learn More</span>
+                <img src="img/safety/Arrow.png" alt="arrow" class="safety-arrow">
+              </a>
+            </div>
+          </div>
+
+          <div class="safety-card">
+            <img src="img/safety/2.png" alt="Assuring Cleanliness" class="safety-img">
+            <div class="safety-overlay">
+              <h3>Assuring Cleanliness</h3>
+              <p>Rigid 4-Step Sterilization process, assuring a safe a spotless clinic.</p>
+              <a href="#" class="safety-link">
+                <img src="img/safety/Search.png" alt="search" class="safety-icon"> 
+                <span>Learn More</span>
+                <img src="img/safety/Arrow.png" alt="arrow" class="safety-arrow">
+              </a>
+            </div>
+          </div>
+
+          <div class="safety-card">
+            <img src="img/safety/1.png" alt="Experience AIPS" class="safety-img">
+            <div class="safety-overlay dark">
+              <h3>Experience AIPS</h3>
+              <p>Our AI- Powered Sterilization (AIPS) Monitoring system from DORI, USA — Exclusively at Clove</p>
+              <a href="#" class="safety-link">
+                <img src="img/safety/Search.png" alt="search" class="safety-icon"> 
+                <span>Learn More</span>
+                <img src="img/safety/Arrow.png" alt="arrow" class="safety-arrow">
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- review section  -->
+    <section class="reviews-section">
+      <div class="reviews-container">
+        <h2 class="reviews-heading">Google Reviews</h2>
+        <div class="reviews-grid">
+          <div class="reviews-left">
+            <img src="img/review/google.png" alt="Google" class="google-logo">
+            <div class="google-rating">
+              <div class="rating-row">
+                <div class="rating-stars">★</div>
+                <div class="rating-divider"></div>
+                <div class="rating-value">4.9</div>
+              </div>
+              <div class="rating-count">(1.6 Lakh +)</div>
+              <div class="rating-sub">Verified Google Ratings</div>
+            </div>
+          </div>
+
+          <div class="reviews-right">
+            <div class="reviews-slider">
+              <div class="reviews-track">
+                <!-- repeated review cards -->
+                <div class="review-card">
+                  <div class="review-card-inner">
+                      <div class="review-badge"><img src="img/review/google.png" alt="google"></div>
+                      <img src="img/review/review.png" alt="Client" class="review-avatar">
+                      <div class="review-title">Neha Singh</div>
+                      <div class="review-stars">★★★★★</div>
+                      <div class="review-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                  <div class="review-card-inner">
+                    <div class="review-badge"><img src="img/review/google.png" alt="google"></div>
+                    <img src="img/review/review.png" alt="Client" class="review-avatar">
+                    <div class="review-title">Neha Singh</div>
+                    <div class="review-stars">★★★★★</div>
+                    <div class="review-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div>
+                  </div>
+                </div>
+
+                <div class="review-card">
+                  <div class="review-card-inner">
+                    <div class="review-badge"><img src="img/review/google.png" alt="google"></div>
+                    <img src="img/review/review.png" alt="Client" class="review-avatar">
+                    <div class="review-title">Neha Singh</div>
+                    <div class="review-stars">★★★★★</div>
+                    <div class="review-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div>
+                  </div>
+                </div>
+
+                <!-- duplicate for seamless scroll -->
+                <div class="review-card">
+                  <div class="review-card-inner">
+                    <div class="review-badge"><img src="img/review/google.png" alt="google"></div>
+                    <img src="img/review/review.png" alt="Client" class="review-avatar">
+                    <div class="review-title">Neha Singh</div>
+                    <div class="review-stars">★★★★★</div>
+                    <div class="review-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div>
+                  </div>
+                </div>
+
+                <div class="review-card">
+                  <div class="review-card-inner">
+                    <div class="review-badge"><img src="img/review/google.png" alt="google"></div>
+                    <img src="img/review/review.png" alt="Client" class="review-avatar">
+                    <div class="review-title">Neha Singh</div>
+                    <div class="review-stars">★★★★★</div>
+                    <div class="review-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- find us section  -->
+    <section class="findus-section">
+      <div class="findus-container">
+        <div class="findus-header">
+          <h2>Find Us Across India</h2>
+          <p>With over 500 clinics across India, you're never too far from a Clove Dental clinic. Choose your preferred city to book an appointment.</p>
+        </div>
+
+        <div class="findus-grid">
+          <!-- Left side: City cards -->
+          <div class="findus-cities">
+            <div class="city-card">
+              <div class="city-icon">
+                <img src="img/findus/delhi.png" alt="Delhi/NCR">
+              </div>
+              <div class="city-info">
+                <div class="city-name">Delhi/NCR</div>
+                <div class="city-count">190 Clinics</div>
+              </div>
+            </div>
+
+            <div class="city-card">
+              <div class="city-icon">
+                <img src="img/findus/banglore.png" alt="Bangalore">
+              </div>
+              <div class="city-info">
+                <div class="city-name">Banglore</div>
+                <div class="city-count">110 Clinics</div>
+              </div>
+            </div>
+
+            <div class="city-card">
+              <div class="city-icon">
+                <img src="img/findus/mumbai.png" alt="Mumbai">
+              </div>
+              <div class="city-info">
+                <div class="city-name">Mumbai</div>
+                <div class="city-count">40 Clinics</div>
+              </div>
+            </div>
+
+            <div class="city-card">
+              <div class="city-icon">
+                <img src="img/findus/chennai.png" alt="Chennai">
+              </div>
+              <div class="city-info">
+                <div class="city-name">Chennai</div>
+                <div class="city-count">59 Clinics</div>
+              </div>
+            </div>
+
+            <div class="city-card">
+              <div class="city-icon">
+                <img src="img/findus/hydrabad.png" alt="Hyderabad">
+              </div>
+              <div class="city-info">
+                <div class="city-name">Hydrabad</div>
+                <div class="city-count">76 Clinics</div>
+              </div>
+            </div>
+
+            <div class="city-card">
+              <div class="city-icon">
+                <img src="img/findus/punjab.png" alt="Punjab">
+              </div>
+              <div class="city-info">
+                <div class="city-name">Punjab</div>
+                <div class="city-count">27 Clinics</div>
+              </div>
+            </div>
+
+            <div class="city-card">
+              <div class="city-icon">
+                <img src="img/findus/pune.png" alt="Pune">
+              </div>
+              <div class="city-info">
+                <div class="city-name">Pune</div>
+                <div class="city-count">76 Clinics</div>
+              </div>
+            </div>
+
+            <div class="city-card">
+              <div class="city-icon">
+                <img src="img/findus/ahemdabad.png" alt="Ahmedabad">
+              </div>
+              <div class="city-info">
+                <div class="city-name">Ahemdabad</div>
+                <div class="city-count">27 Clinics</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right side: Clinic images grid -->
+          <div class="findus-images">
+            <div class="clinic-img">
+              <img src="img/findus/1.png" alt="Clinic 1">
+            </div>
+            <div class="clinic-img">
+              <img src="img/findus/2.png" alt="Clinic 2">
+            </div>
+            <div class="clinic-img">
+              <img src="img/findus/3.png" alt="Clinic 3">
+            </div>
+            <div class="clinic-img">
+              <img src="img/findus/4.png" alt="Clinic 4">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- expert guidance section  -->
+    <section class="expert-section">
+      <div class="expert-container">
+        <div class="expert-grid">
+          <!-- Left: Form card -->
+          <div class="expert-form-card">
+            <h3>Expert Guidance for Healthy Smiles</h3>
+            <p>Book your free consultation today and take the first step towards healthy, beautiful teeth.</p>
+
+            <form id="expertForm">
+              <div class="form-group">
+                <input type="text" class="form-input radius" name="name" placeholder="Name" required>
+              </div>
+              <div class="form-group">
+                <input type="tel" class="form-input radius" name="phone" placeholder="Mobile Number" required>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="expertTerms" required>
+                <label for="expertTerms">I agree to CLOVE Dental's <a href="#">Terms</a> and <a href="#">Privacy Policy</a> and consent to contact via phone, email, or SMS.</label>
+              </div>
+              <button type="submit" class="btn-submit">Book a Free Consultation</button>
+            </form>
+          </div>
+
+          <!-- Middle: Promotion / poster -->
+          <div class="expert-promo-card">
+            <div class="promo-image">
+              <img src="img/expert.png" alt="Clove Dental promo">
+            </div>
+            <div class="expert-offer-card">
+                <h4>Dental Health Plan-Anniversary Plan</h4>
+                <ul class="offer-list">
+                <li>₹1,700 treatment voucher redeemable against any dental procedure.</li>
+                <li>₹1,000 additional voucher for any treatment (Only one voucher can be used per bill).</li>
+                <li>Unlimited dental consultations and 2D X-rays for an entire year.</li>
+                </ul>
+                <div class="special-off">
+                    <div class="special-price">Special Offer <br> <strong>₹399</strong> <span class="strike">₹5100</span></div>
+                    <button class="btn btn-primary buy-now">Buy Now</button>
+
+                </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ / Frequently Asked Questions section  -->
+    <section class="faq-section">
+      <div class="faq-container">
+        <h2 class="faq-title">Frequently Asked Questions</h2>
+        
+        <div class="faq-grid">
+          <!-- Left column -->
+          <div class="faq-column">
+            <div class="faq-item">
+              <div class="faq-question">
+                <span>Can i choose the dentist on my own for treatment ?</span>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer"></div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <span>Will i get the same doctor each time i visit the same clinic ?</span>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer"></div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <span>How you are able to provide less prices than other dental brands ?</span>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer"></div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <span>How you are able to provide less prices than other dental brands ?</span>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer"></div>
+            </div>
+          </div>
+
+          <!-- Right column -->
+          <div class="faq-column">
+            <div class="faq-item">
+              <div class="faq-question">
+                <span>What are your dental clinic timings?</span>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer"></div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <span>How can I book an appointment?</span>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer"></div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <span>How frequently should I visit a dentist?</span>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer section  -->
+    <footer class="footer" role="contentinfo">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-left">
+            <div class="footer-logo">
+              <div class="logo-text">clove <span>:)</span></div>
+              <div class="logo-label">DENTAL</div>
+            </div>
+          </div>
+          <div class="subfooter">
+              <nav class="footer-right" aria-label="Footer navigation">
+                  <a href="privacy.html">Privacy Policy</a>
+                  <a href="terms.html">Terms of Service</a>
+                  <a href="accessibility.html">Accessibility</a>
+                </nav>
+                <div class="footer-divider" aria-hidden="true"></div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 Clove Dental. All Rights Reserved. Clove Dental is a brand name of M/s. SStar Dental Centre Private Limited. Managed By Unbound</p>
+                </div>
+            </div>
+        </div>
+      </div>
+    </footer>
+    </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
